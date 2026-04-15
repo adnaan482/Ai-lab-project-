@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EduAI — Your Personal AI Tutor</title>
+  <meta name="description" content="EduAI is your intelligent AI tutor that teaches step-by-step with patience and clarity. Master any subject with personalized guidance."/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <div class="logo-icon">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <circle cx="16" cy="16" r="15" fill="url(#logoGrad)"/>
+            <path d="M10 12h12M10 16h8M10 20h10" stroke="white" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="22" cy="10" r="3" fill="#a78bfa"/>
+            <defs>
+              <linearGradient id="logoGrad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#6366f1"/>
+                <stop offset="1" stop-color="#8b5cf6"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <span class="logo-text">Edu<span class="logo-accent">AI</span></span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#subjects">Subjects</a></li>
+        <li><a href="#demo">Try Demo</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#demo" class="btn-outline">Try Free</a>
+        <a href="#demo" class="btn-primary">Get Started</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#subjects">Subjects</a>
+      <a href="#demo">Try Demo</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="particles" id="particles"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          AI-Powered Learning
+        </div>
+        <h1 class="hero-title">
+          Learn Smarter with Your
+          <span class="gradient-text">Personal AI Tutor</span>
+        </h1>
+        <p class="hero-subtitle">
+          Not just answers — <strong>real understanding</strong>. EduAI teaches you step-by-step with patience, clarity, and personalized guidance tailored just for you.
+        </p>
+        <div class="hero-cta">
+          <a href="#demo" class="btn-hero-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Start Learning Free
+          </a>
+          <a href="#how-it-works" class="btn-hero-secondary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><polygon points="5 3 19 12 5 21 5 3" fill="currentColor"/></svg>
+            See How It Works
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-num">50K+</span>
+            <span class="stat-label">Students Helped</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">98%</span>
+            <span class="stat-label">Satisfaction Rate</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num">15+</span>
+            <span class="stat-label">Subjects Covered</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="chat-preview">
+          <div class="chat-header">
+            <div class="chat-avatar">
+              <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+                <circle cx="16" cy="16" r="15" fill="url(#cvGrad)"/>
+                <path d="M10 12h12M10 16h8M10 20h10" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                <defs>
+                  <linearGradient id="cvGrad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#6366f1"/><stop offset="1" stop-color="#8b5cf6"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div>
+              <div class="chat-name">EduAI Tutor</div>
+              <div class="chat-status"><span class="status-dot"></span>Always Online</div>
+            </div>
+          </div>
+          <div class="chat-messages">
+            <div class="msg msg-user">What is the Pythagorean theorem?</div>
+            <div class="msg msg-ai">
+              <div class="msg-step">🔍 Let me break this down for you!</div>
+              <div class="msg-text">In a right triangle, the square of the <strong>hypotenuse</strong> equals the sum of squares of the other two sides:</div>
+              <div class="formula">a² + b² = c²</div>
+              <div class="msg-tip">💡 Think of it as the magic rule of right triangles!</div>
+            </div>
+            <div class="msg msg-user">Can you show an example?</div>
+            <div class="msg msg-ai typing">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            </div>
+          </div>
+          <div class="chat-input-bar">
+            <input type="text" placeholder="Ask anything..." readonly/>
+            <button class="send-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13" stroke="white" stroke-width="2" stroke-linecap="round"/><path d="M22 2L15 22 11 13 2 9l20-7z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="floating-card card-math">
+          <span>📐</span> Algebra Solved!
+        </div>
+        <div class="floating-card card-score">
+          <span class="score-icon">⭐</span>
+          <div>
+            <div class="score-label">Your Score</div>
+            <div class="score-val">95/100</div>
+          </div>
+        </div>
+        <div class="floating-card card-tip">
+          <span>💡</span> Pro Tip Unlocked
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-indicator">
+        <div class="scroll-line"></div>
+        <span>Scroll to explore</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="section-container">
+      <div class="section-badge">✨ Why EduAI?</div>
+      <h2 class="section-title">Everything You Need to <span class="gradient-text">Excel</span></h2>
+      <p class="section-subtitle">Powered by cutting-edge AI, designed for real learning — not just quick answers.</p>
+      <div class="features-grid">
+        <div class="feature-card" data-delay="0">
+          <div class="feature-icon" style="--icon-color: #6366f1;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M9 11l3 3L22 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Step-by-Step Teaching</h3>
+          <p>Every answer follows a structured 6-step approach: understand, explain, solve, answer, tip, and practice.</p>
+        </div>
+        <div class="feature-card" data-delay="100">
+          <div class="feature-icon" style="--icon-color: #8b5cf6;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/><path d="M12 6v6l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Available 24/7</h3>
+          <p>Study at midnight or at dawn. EduAI never sleeps, never gets impatient, and is always ready to help you.</p>
+        </div>
+        <div class="feature-card" data-delay="200">
+          <div class="feature-icon" style="--icon-color: #a78bfa;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="2"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Beginner Friendly</h3>
+          <p>Complex topics explained as simply as possible. Ask for a simpler explanation anytime — we teach at your level.</p>
+        </div>
+        <div class="feature-card" data-delay="300">
+          <div class="feature-icon" style="--icon-color: #ec4899;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Practice Questions</h3>
+          <p>After every explanation, get a fresh practice question to test your understanding and reinforce learning.</p>
+        </div>
+        <div class="feature-card" data-delay="400">
+          <div class="feature-icon" style="--icon-color: #f59e0b;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Instant Responses</h3>
+          <p>No waiting. Get detailed, thoughtful explanations within seconds for any question you throw at us.</p>
+        </div>
+        <div class="feature-card" data-delay="500">
+          <div class="feature-icon" style="--icon-color: #10b981;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Multi-Subject Support</h3>
+          <p>From Math to Physics, Programming to History — EduAI covers all the subjects you need for school and beyond.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="section-container">
+      <div class="section-badge">🔄 The Process</div>
+      <h2 class="section-title">How EduAI <span class="gradient-text">Teaches You</span></h2>
+      <p class="section-subtitle">A proven 6-step framework that builds deep understanding, not just surface answers.</p>
+      <div class="steps-container">
+        <div class="steps-line"></div>
+        <div class="step-item" data-step="1">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <div class="step-icon">🔍</div>
+            <h3>Understand the Problem</h3>
+            <p>We restate your question in simple words so you're sure we understood what you're asking.</p>
+          </div>
+        </div>
+        <div class="step-item" data-step="2">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <div class="step-icon">🧠</div>
+            <h3>Concept Explanation</h3>
+            <p>The underlying concept is explained clearly using simple language, just like a beginner would need.</p>
+          </div>
+        </div>
+        <div class="step-item" data-step="3">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <div class="step-icon">✏️</div>
+            <h3>Step-by-Step Solution</h3>
+            <p>We solve the problem one step at a time, showing all calculations and reasoning clearly.</p>
+          </div>
+        </div>
+        <div class="step-item" data-step="4">
+          <div class="step-number">4</div>
+          <div class="step-content">
+            <div class="step-icon">📌</div>
+            <h3>Final Answer</h3>
+            <p>The final answer is clearly highlighted so there's no confusion about the result.</p>
+          </div>
+        </div>
+        <div class="step-item" data-step="5">
+          <div class="step-number">5</div>
+          <div class="step-content">
+            <div class="step-icon">💡</div>
+            <h3>Quick Tip or Trick</h3>
+            <p>A memory trick, shortcut, or pro tip to help you remember and apply the concept faster.</p>
+          </div>
+        </div>
+        <div class="step-item" data-step="6">
+          <div class="step-number">6</div>
+          <div class="step-content">
+            <div class="step-icon">🧪</div>
+            <h3>Practice Question</h3>
+            <p>Try a similar question yourself to solidify your learning and build real confidence.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUBJECTS -->
+  <section class="subjects" id="subjects">
+    <div class="section-container">
+      <div class="section-badge">📚 Subjects</div>
+      <h2 class="section-title">Master Any <span class="gradient-text">Subject</span></h2>
+      <p class="section-subtitle">From school homework to competitive exams — EduAI has you covered.</p>
+      <div class="subjects-grid">
+        <div class="subject-card" style="--accent: #6366f1;">
+          <div class="subject-emoji">📐</div>
+          <h3>Mathematics</h3>
+          <p>Algebra, Geometry, Calculus, Statistics & more</p>
+          <div class="subject-tag">Most Popular</div>
+        </div>
+        <div class="subject-card" style="--accent: #8b5cf6;">
+          <div class="subject-emoji">⚛️</div>
+          <h3>Physics</h3>
+          <p>Mechanics, Thermodynamics, Electromagnetism</p>
+        </div>
+        <div class="subject-card" style="--accent: #10b981;">
+          <div class="subject-emoji">🧪</div>
+          <h3>Chemistry</h3>
+          <p>Organic, Inorganic, Physical Chemistry</p>
+        </div>
+        <div class="subject-card" style="--accent: #ec4899;">
+          <div class="subject-emoji">🧬</div>
+          <h3>Biology</h3>
+          <p>Cell Biology, Genetics, Anatomy & Physiology</p>
+        </div>
+        <div class="subject-card" style="--accent: #f59e0b;">
+          <div class="subject-emoji">💻</div>
+          <h3>Computer Science</h3>
+          <p>Programming, Algorithms, Data Structures</p>
+        </div>
+        <div class="subject-card" style="--accent: #14b8a6;">
+          <div class="subject-emoji">🌍</div>
+          <h3>History</h3>
+          <p>World History, Civilizations, Modern Events</p>
+        </div>
+        <div class="subject-card" style="--accent: #f43f5e;">
+          <div class="subject-emoji">✍️</div>
+          <h3>English</h3>
+          <p>Grammar, Essays, Comprehension, Literature</p>
+        </div>
+        <div class="subject-card" style="--accent: #3b82f6;">
+          <div class="subject-emoji">🧩</div>
+          <h3>Logic & Reasoning</h3>
+          <p>Puzzles, Aptitude, Critical Thinking</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEMO / CHAT -->
+  <section class="demo-section" id="demo">
+    <div class="section-container">
+      <div class="section-badge">🚀 Live Demo</div>
+      <h2 class="section-title">Try EduAI <span class="gradient-text">Right Now</span></h2>
+      <p class="section-subtitle">Ask any question and see how EduAI teaches step by step.</p>
+      <div class="demo-wrapper">
+        <div class="demo-sidebar">
+          <h3>Sample Questions</h3>
+          <div class="sample-questions" id="sampleQuestions">
+            <button class="sample-q" data-q="What is the Pythagorean theorem?">📐 Pythagorean Theorem</button>
+            <button class="sample-q" data-q="Explain Newton's laws of motion">⚛️ Newton's Laws</button>
+            <button class="sample-q" data-q="What is photosynthesis?">🌿 Photosynthesis</button>
+            <button class="sample-q" data-q="How do loops work in programming?">💻 Programming Loops</button>
+            <button class="sample-q" data-q="What is compound interest?">💰 Compound Interest</button>
+            <button class="sample-q" data-q="Explain the water cycle">🌊 Water Cycle</button>
+          </div>
+          <div class="demo-info">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/><path d="M12 8v4M12 16h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            Click a question or type your own!
+          </div>
+        </div>
+        <div class="demo-chat" id="demoChat">
+          <div class="demo-chat-header">
+            <div class="chat-avatar-sm">
+              <svg width="22" height="22" viewBox="0 0 32 32" fill="none">
+                <circle cx="16" cy="16" r="15" fill="url(#demoGrad)"/>
+                <path d="M10 12h12M10 16h8M10 20h10" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                <defs>
+                  <linearGradient id="demoGrad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#6366f1"/><stop offset="1" stop-color="#8b5cf6"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div>
+              <strong>EduAI Tutor</strong>
+              <div class="online-badge"><span class="status-dot"></span>Online & Ready</div>
+            </div>
+          </div>
+          <div class="demo-messages" id="demoMessages">
+            <div class="demo-msg ai-msg">
+              <div class="ai-bubble">
+                👋 Hello! I'm <strong>EduAI</strong>, your personal tutor. Ask me anything — I'll teach you step-by-step with patience and clarity! 🎓
+              </div>
+            </div>
+          </div>
+          <div class="demo-input-area">
+            <input type="text" id="demoInput" placeholder="Type your question here..." maxlength="300"/>
+            <button id="demoSend" class="demo-send-btn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M22 2L11 13" stroke="white" stroke-width="2" stroke-linecap="round"/><path d="M22 2L15 22 11 13 2 9l20-7z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="section-container">
+      <div class="section-badge">💬 Student Stories</div>
+      <h2 class="section-title">What Students <span class="gradient-text">Say About Us</span></h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"EduAI explained calculus so clearly that I finally understood derivatives after failing for months. It's like having a personal tutor who never gives up on you!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #6366f1, #8b5cf6);">A</div>
+            <div>
+              <strong>Ayesha Rahman</strong>
+              <span>Grade 11 Student</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card featured">
+          <div class="stars">★★★★★</div>
+          <p>"The step-by-step approach is absolutely brilliant. I went from failing physics to topping my class in just 3 weeks. EduAI doesn't just answer — it TEACHES!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #8b5cf6, #ec4899);">M</div>
+            <div>
+              <strong>Muhammad Ali</strong>
+              <span>University Freshman</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"As a parent, I love that EduAI is always patient and encouraging. My daughter has become so much more confident in math. Highly recommended to every student!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #10b981, #14b8a6);">S</div>
+            <div>
+              <strong>Sara Khan</strong>
+              <span>Parent of Grade 8 Student</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-bg">
+      <div class="orb orb-cta-1"></div>
+      <div class="orb orb-cta-2"></div>
+    </div>
+    <div class="cta-container">
+      <h2>Ready to Start Learning?</h2>
+      <p>Join thousands of students who are mastering subjects with EduAI's step-by-step teaching method.</p>
+      <div class="cta-buttons">
+        <a href="#demo" class="btn-hero-primary large">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Start Learning For Free
+        </a>
+      </div>
+      <div class="cta-note">No signup required • Ask your first question now</div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <div class="logo-icon">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+              <circle cx="16" cy="16" r="15" fill="url(#footerGrad)"/>
+              <path d="M10 12h12M10 16h8M10 20h10" stroke="white" stroke-width="2" stroke-linecap="round"/>
+              <defs>
+                <linearGradient id="footerGrad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#6366f1"/><stop offset="1" stop-color="#8b5cf6"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <span class="logo-text">Edu<span class="logo-accent">AI</span></span>
+        </div>
+        <p>Your personal AI tutor, available 24/7 to help you understand any concept, step by step.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="#features">Features</a>
+          <a href="#subjects">Subjects</a>
+          <a href="#demo">Try Demo</a>
+        </div>
+        <div class="footer-col">
+          <h4>Learn</h4>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#demo">Ask a Question</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 EduAI. Built with ❤️ for students everywhere.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
